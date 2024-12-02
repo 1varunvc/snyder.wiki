@@ -1,6 +1,8 @@
 # Snyder Wiki Home
 
-Welcome to the **Snyder Project Wiki**! This Wiki serves as the central hub for all documentation related to the Snyder project, including guidelines, development roadmaps, and project-related enhancements. Navigate through the various sections below to find the information you need.
+Welcome to **Snyder Wiki**!
+
+This Wiki serves as the central hub for all documentation related to the project, including guidelines, development roadmaps, and project-related enhancements. Navigate through the various sections below to find the information you need.
 
 ## Index
 

@@ -28,7 +28,7 @@ Welcome to the **Snyder Project Wiki**! This Wiki serves as the central hub for 
   - [Usage Notes](Usage-Notes)
 
 ### Roadmap
-- [v1.0.0 - Project Roadmap for Snyder](Project-Roadmap-for-Snyder)
+- [v1.0.0](Project-Roadmap-for-Snyder)
   - [Project Initialization and Setup](Project-Initialization-and-Setup)
   - [Backend Development](Backend-Development)
   - [Frontend Development](Frontend-Development)

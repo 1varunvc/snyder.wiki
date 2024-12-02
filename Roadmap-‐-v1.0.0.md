@@ -1,4 +1,4 @@
-# v1.0.0 - Project Roadmap
+# v1.0.0
 
 ## Project Initialization and Setup
 

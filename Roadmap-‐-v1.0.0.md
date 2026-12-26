@@ -53,7 +53,7 @@
 ## Testing and Quality Assurance
 
 1. Set Up Unit Testing with Jest and React Testing Library
-2. Implement End-to-End Testing with Cypress
+2. Implement End-to-End Testing with Playwright
 3. Configure Continuous Integration with GitHub Actions
 
 ---
